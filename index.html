@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>H.M.H - استارتاپ نوآوری و فناوری</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">H.M.H</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">صفحه اول</a></li>
+                <li><a href="#about" class="nav-link">درباره ما</a></li>
+                <li><a href="#projects" class="nav-link">پروژه‌ها</a></li>
+                <li><a href="#contact" class="nav-link">تماس</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Dark Mode Toggle -->
+    <div class="dark-mode-toggle">
+        <button id="theme-toggle" class="theme-btn">
+            <i class="fas fa-moon"></i>
+        </button>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <canvas id="canvas-hero"></canvas>
+        <div class="hero-content">
+            <h1 class="hero-title">H.M.H</h1>
+            <p class="hero-subtitle">نوآوری در الکترونیک، هوش مصنوعی و امنیت شبکه</p>
+            <button class="cta-button">کاوش کنید</button>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+            <div class="wheel"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-container">
+            <div class="about-content">
+                <h2 class="section-title">درباره H.M.H</h2>
+                <p class="about-text">
+                    H.M.H یک استارتاپ فناورانه است که در حوزه‌های الکترونیک، هوش مصنوعی و امنیت شبکه فعالیت می‌کند. 
+                    با تیمی متخصص و متعهد، ما به دنبال حل‌های نوآورانه برای چالش‌های پیچیده‌ی صنعتی هستیم.
+                </p>
+                <p class="about-text">
+                    تجربه و دانش عمیق ما در این زمینه‌ها، ما را قادر می‌سازد تا محصولات و خدمات باکیفیت‌های بالا 
+                    را برای مشتریان عزیز خود ارائه دهیم.
+                </p>
+                
+                <div class="stats-container">
+                    <div class="stat-card">
+                        <div class="stat-number">15</div>
+                        <div class="stat-label">متخصص</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">32</div>
+                        <div class="stat-label">پروژه انجام شده</div>
+                    </div>
+                </div>
+            </div>
+            <div class="about-visual">
+                <canvas id="canvas-about"></canvas>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <h2 class="section-title">پروژه‌های ما</h2>
+        <p class="section-subtitle">۳۲ پروژه‌ی موفق در حوزه‌های مختلف</p>
+        
+        <div class="projects-grid">
+            <div class="project-card" data-aos="fade-up">
+                <div class="project-icon-wrapper">
+                    <svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <path d="M13 10V3L4 14h7v7l9-11h-7z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <h3>سیستم‌های الکترونیکی</h3>
+                <p>طراحی و ساخت سیستم‌های الکترونیکی پیشرفته برای کاربردهای صنعتی و تجاری</p>
+            </div>
+            <div class="project-card" data-aos="fade-up">
+                <div class="project-icon-wrapper">
+                    <svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <circle cx="12" cy="12" r="1"/><path d="M12 1v6m0 6v6M4.22 4.22l4.24 4.24m5.08 5.08l4.24 4.24M1 12h6m6 0h6M4.22 19.78l4.24-4.24m5.08-5.08l4.24-4.24" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <h3>هوش مصنوعی</h3>
+                <p>توسعه راه‌حل‌های یادگیری ماشین و شبکه‌های عصبی برای بهینه‌سازی فرآیندها</p>
+            </div>
+            <div class="project-card" data-aos="fade-up">
+                <div class="project-icon-wrapper">
+                    <svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <h3>امنیت شبکه</h3>
+                <p>پیاده‌سازی پروتکل‌های امنیتی پیشرفته و حفاظت از سیستم‌های حساس</p>
+            </div>
+            <div class="project-card" data-aos="fade-up">
+                <div class="project-icon-wrapper">
+                    <svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="2" y1="20" x2="22" y2="20"/>
+                    </svg>
+                </div>
+                <h3>توسعه نرم‌افزار</h3>
+                <p>ایجاد نرم‌افزارهای سفارشی برای نیاز‌های خاص مشتریان</p>
+            </div>
+            <div class="project-card" data-aos="fade-up">
+                <div class="project-icon-wrapper">
+                    <svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <line x1="12" y1="2" x2="12" y2="22"/><polyline points="19 5 9 15 15 15 5 25"/><polyline points="19 19 9 9 15 9 5 -1"/>
+                    </svg>
+                </div>
+                <h3>تحلیل داده</h3>
+                <p>استخراج و تحلیل داده‌های پیچیده برای تصمیم‌گیری بهتر</p>
+            </div>
+            <div class="project-card" data-aos="fade-up">
+                <div class="project-icon-wrapper">
+                    <svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/><path d="M12 5v14M5 12h14" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <h3>راه‌حل‌های ابری</h3>
+                <p>طراحی و استقرار زیرساخت‌های ابری قابل‌اعتماد و مقیاس‌پذیر</p>
+            </div>
+        </div>
+
+        <div class="projects-showcase">
+            <canvas id="canvas-projects"></canvas>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">تماس با ما</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="contact-item" onclick="copyToClipboard('example@hmh.ir')">
+                    <div class="contact-icon">📧</div>
+                    <div class="contact-details">
+                        <p class="contact-label">ایمیل</p>
+                        <p class="contact-value" id="email-value">example@hmh.ir</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item" onclick="copyToClipboard('+98 21 1234 5678')">
+                    <div class="contact-icon">📱</div>
+                    <div class="contact-details">
+                        <p class="contact-label">تلفن</p>
+                        <p class="contact-value" id="phone-value">+98 21 1234 5678</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item" onclick="copyToClipboard('تهران، خیابان آزادی')">
+                    <div class="contact-icon">📍</div>
+                    <div class="contact-details">
+                        <p class="contact-label">آدرس</p>
+                        <p class="contact-value" id="address-value">تهران، خیابان آزادی</p>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact-form">
+                <input type="text" placeholder="نام شما" required>
+                <input type="email" placeholder="ایمیل شما" required>
+                <textarea placeholder="پیام شما" rows="5" required></textarea>
+                <button type="submit" class="submit-btn">ارسال پیام</button>
+            </form>
+        </div>
+
+        <div class="notification" id="notification"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; ۲۰۲۵ H.M.H - تمام حقوق محفوظ است</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
